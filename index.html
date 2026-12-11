@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نسخة الإدارة الخاصة — منصة القمة في اللغة العربية</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #eef3f9;
+      --primary: #0a4a63;
+      --primary-dark: #063142;
+      --accent: #f38b00;
+      --accent-hover: #d87800;
+      --accent-soft: #fff5e6;
+      --text: #102432;
+      --muted: #586d7d;
+      --border: #dce4ee;
+      --success: #157347;
+      --success-bg: #e8f6ee;
+      --danger: #b42318;
+      --danger-bg: #fef3f2;
+      --radius: 15px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0 0 88px 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+      line-height: 1.75;
+      text-align: right;
+    }
+
+    .topbar {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      padding: 15px 18px;
+      position: sticky;
+      top: 0;
+      z-index: 25;
+      box-shadow: 0 2px 10px rgba(6, 49, 66, 0.16);
+    }
+
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-title { margin: 0; font-size: 1.18rem; font-weight: 800; }
+    .brand-sub { margin: 2px 0 0 0; font-size: 0.85rem; color: #d7ecf4; }
+
+    .container {
+      max-width: 980px;
+      margin: 18px auto 0 auto;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(10, 74, 99, 0.04);
+    }
+
+    .card-quran {
+      border-right: 5px solid var(--accent);
+      background: linear-gradient(180deg, #fffdf9 0%, #ffffff 100%);
+    }
+
+    .section-heading {
+      margin: 0 0 10px 0;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .muted { color: var(--muted); font-size: 0.9rem; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .field-group { margin-bottom: 12px; }
+
+    .field-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .field-group input,
+    .field-group textarea,
+    .field-group select {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.94rem;
+      background: #ffffff;
+    }
+
+    .field-group textarea { min-height: 76px; resize: vertical; }
+
+    .btn {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 15px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .btn:hover { background: var(--primary-dark); }
+
+    .btn-accent { background: var(--accent); color: #ffffff; }
+    .btn-accent:hover { background: var(--accent-hover); }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    .btn-outline:hover { background: var(--surface-soft); }
+
+    .btn-danger {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #f2c5c1;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      background: var(--surface-soft);
+      color: var(--primary);
+      margin-left: 6px;
+    }
+
+    .badge-quran {
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+    }
+
+    .item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-around;
+      padding: 6px 4px;
+      z-index: 25;
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 6px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      flex: 1;
+      max-width: 190px;
+      font-family: inherit;
+    }
+
+    .nav-btn.active {
+      color: var(--primary);
+      background: var(--surface-soft);
+    }
+
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1 class="brand-title">القمة — نسخة الإدارة الخاصة</h1>
+        <p class="brand-sub">إضافة وتعديل الدروس والآيات وفيديوهات يوتيوب والأسئلة وتصدير التحديث</p>
+      </div>
+      <button class="btn btn-accent" onclick="installHint()">⬇ تثبيت على الهاتف</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="tab-lessons" class="tab-section">
+      <div class="card card-quran">
+        <h2 class="section-heading">إضافة درس أو آية قرآنية مع إعرابها وفيديو يوتيوب</h2>
+        <p class="muted">البيانات التي تضيفها هنا تُحفظ تلقائياً على متصفح هاتفك أو جهازك، ويمكنك تصديرها كملف JSON لدمجها في نسخة الطلاب.</p>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="branchSelect">الفرع</label>
+            <select id="branchSelect" onchange="toggleQuranInputs()">
+              <option value="إعراب القرآن الكريم">إعراب القرآن الكريم</option>
+              <option value="النحو">النحو</option>
+              <option value="البلاغة">البلاغة</option>
+              <option value="النصوص والقراءة">النصوص والقراءة</option>
+              <option value="الأدب والإملاء">الأدب والإملاء</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="gradeSelect">الصف أو القسم</label>
+            <select id="gradeSelect">
+              <option value="عام لكل محبي العربية">عام لكل محبي العربية</option>
+              <option value="السادس الابتدائي">السادس الابتدائي</option>
+              <option value="الأول الإعدادي">الأول الإعدادي</option>
+              <option value="الثاني الإعدادي">الثاني الإعدادي</option>
+              <option value="الثالث الإعدادي">الثالث الإعدادي</option>
+              <option value="الأول الثانوي">الأول الثانوي</option>
+              <option value="الثاني الثانوي">الثاني الثانوي</option>
+              <option value="الثالث الثانوي">الثالث الثانوي</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="quranInputs" class="grid-2">
+          <div class="field-group">
+            <label for="verseInput">نص الآية القرآنية (مشكولة)</label>
+            <input id="verseInput" type="text" placeholder="مثال: ﴿ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ﴾" />
+          </div>
+          <div class="field-group">
+            <label for="surahInput">اسم السورة ورقم الآية</label>
+            <input id="surahInput" type="text" placeholder="مثال: سورة البقرة — الآية ٢٠" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="titleInput">عنوان الدرس أو الآية</label>
+          <input id="titleInput" type="text" placeholder="مثال: إعراب: إنّ الله على كل شيء قدير" />
+        </div>
+
+        <div class="field-group">
+          <label for="summaryInput">الخلاصة أو الفائدة النحوية</label>
+          <textarea id="summaryInput" placeholder="اكتب ملخص الدرس أو الفائدة النحوية..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="parsingInput">جدول الإعراب (كل سطر: الكلمة | الحكم الإعرابي | العلامة)</label>
+          <textarea id="parsingInput" placeholder="قَدِيرٌ | خبر إنّ مرفوع | الضمة الظاهرة"></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="youtubeInput">رابط فيديو شرح على يوتيوب (اختياري)</label>
+          <input id="youtubeInput" type="url" placeholder="https://youtu.be/... أو https://www.youtube.com/watch?v=..." />
+        </div>
+
+        <button class="btn btn-accent" onclick="addLesson()">حفظ الدرس / الآية</button>
+        <span id="lessonNotice" class="muted" style="margin-right:10px;"></span>
+      </div>
+
+      <div class="card">
+        <h3 class="section-heading">الدروس والآيات المحفوظة (<span id="lessonsCount">٠</span>)</h3>
+        <div id="lessonsList"></div>
+      </div>
+    </section>
+
+    <section id="tab-quiz" class="tab-section hidden">
+      <div class="card">
+        <h2 class="section-heading">إضافة سؤال اختباري مع التعليل</h2>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="qBranchSelect">فرع السؤال</label>
+            <select id="qBranchSelect">
+              <option value="إعراب القرآن الكريم">إعراب القرآن الكريم</option>
+              <option value="النحو">النحو</option>
+              <option value="البلاغة">البلاغة</option>
+              <option value="النصوص والقراءة">النصوص والقراءة</option>
+              <option value="الأدب والإملاء">الأدب والإملاء</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="qCorrectSelect">الاختيار الصحيح</label>
+            <select id="qCorrectSelect">
+              <option value="0">الأول</option>
+              <option value="1">الثاني</option>
+              <option value="2">الثالث</option>
+              <option value="3">الرابع</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="qTextInput">نص السؤال</label>
+          <textarea id="qTextInput" placeholder="اكتب نص السؤال..."></textarea>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group"><label>الاختيار الأول</label><input id="opt0" type="text" /></div>
+          <div class="field-group"><label>الاختيار الثاني</label><input id="opt1" type="text" /></div>
+          <div class="field-group"><label>الاختيار الثالث</label><input id="opt2" type="text" /></div>
+          <div class="field-group"><label>الاختيار الرابع</label><input id="opt3" type="text" /></div>
+        </div>
+
+        <div class="field-group">
+          <label for="qExplainInput">التعليل وشرح الإجابة</label>
+          <textarea id="qExplainInput" placeholder="اكتب سبب صحة الإجابة..."></textarea>
+        </div>
+
+        <button class="btn" onclick="addQuestion()">حفظ السؤال</button>
+        <span id="questionNotice" class="muted" style="margin-right:10px;"></span>
+      </div>
+
+      <div class="card">
+        <h3 class="section-heading">الأسئلة المحفوظة (<span id="questionsCount">٠</span>)</h3>
+        <div id="questionsList"></div>
+      </div>
+    </section>
+
+    <section id="tab-export" class="tab-section hidden">
+      <div class="card">
+        <h2 class="section-heading">تصدير بياناتك لنسخة الطلاب</h2>
+        <p class="muted">بعد إضافة الدروس والآيات وفيديوهات يوتيوب والأسئلة من هاتفك، صدّر ملف التحديث (JSON) أو انسخ البيانات لإضافتها إلى نسخة الطلاب العامة المرفوعة على الرابط.</p>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin:12px 0;">
+          <button class="btn btn-accent" onclick="downloadJson()">تحميل ملف التحديث (JSON)</button>
+          <button class="btn btn-outline" onclick="copyPayload()">نسخ بيانات JSON</button>
+          <button class="btn btn-danger" onclick="resetAdminData()">إفراغ البيانات المحلية</button>
+        </div>
+        <div id="exportNotice" class="muted"></div>
+
+        <div class="field-group" style="margin-top:14px;">
+          <label for="jsonPreview">معاينة بيانات التحديث (JSON)</label>
+          <textarea id="jsonPreview" readonly style="min-height:170px; direction:ltr; text-align:left; font-family:monospace; font-size:0.82rem;"></textarea>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-tab="lessons" onclick="switchTab('lessons')">الدروس والآيات</button>
+    <button class="nav-btn" data-tab="quiz" onclick="switchTab('quiz')">الأسئلة</button>
+    <button class="nav-btn" data-tab="export" onclick="switchTab('export')">تصدير للطلاب</button>
+  </nav>
+
+  <script>
+    let adminLessons = [];
+    let adminQuestions = [];
+
+    function toArabicDigits(num) {
+      return String(num).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+    }
+
+    function loadAdminData() {
+      try {
+        adminLessons = JSON.parse(localStorage.getItem("qimma_admin_lessons_v1") || "[]");
+        if (!Array.isArray(adminLessons)) adminLessons = [];
+      } catch (e) { adminLessons = []; }
+
+      try {
+        adminQuestions = JSON.parse(localStorage.getItem("qimma_admin_questions_v1") || "[]");
+        if (!Array.isArray(adminQuestions)) adminQuestions = [];
+      } catch (e) { adminQuestions = []; }
+    }
+
+    function saveAdminData() {
+      localStorage.setItem("qimma_admin_lessons_v1", JSON.stringify(adminLessons));
+      localStorage.setItem("qimma_admin_questions_v1", JSON.stringify(adminQuestions));
+      renderAll();
+    }
+
+    function switchTab(tab) {
+      document.querySelectorAll(".tab-section").forEach(el => el.classList.add("hidden"));
+      document.getElementById("tab-" + tab).classList.remove("hidden");
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tab);
+      });
+      if (tab === "export") updateExportPreview();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleQuranInputs() {
+      const isQuran = document.getElementById("branchSelect").value === "إعراب القرآن الكريم";
+      document.getElementById("quranInputs").style.display = isQuran ? "grid" : "none";
+    }
+
+    function parseParsing(raw) {
+      return raw.split("\n").map(l => l.trim()).filter(Boolean).map(l => {
+        const p = l.split("|").map(s => s.trim());
+        return { word: p[0] || "", ruling: p[1] || "", sign: p[2] || "" };
+      }).filter(r => r.word);
+    }
+
+    function addLesson() {
+      const branch = document.getElementById("branchSelect").value;
+      const grade = document.getElementById("gradeSelect").value;
+      const isQuran = branch === "إعراب القرآن الكريم";
+      const verse = document.getElementById("verseInput").value.trim();
+      const surah = document.getElementById("surahInput").value.trim();
+      const title = document.getElementById("titleInput").value.trim();
+      const summary = document.getElementById("summaryInput").value.trim();
+      const parsing = parseParsing(document.getElementById("parsingInput").value);
+      const youtubeUrl = document.getElementById("youtubeInput").value.trim();
+      const notice = document.getElementById("lessonNotice");
+
+      if (!title || !summary) {
+        notice.textContent = "يرجى إدخال العنوان والخلاصة أولاً.";
+        return;
+      }
+
+      adminLessons.unshift({
+        id: "item-" + Date.now(),
+        branch,
+        grade,
+        isQuran,
+        verse: isQuran ? verse : "",
+        surah: isQuran ? surah : "",
+        title,
+        summary,
+        parsing,
+        youtubeUrl
+      });
+
+      saveAdminData();
+      ["verseInput", "surahInput", "titleInput", "summaryInput", "parsingInput", "youtubeInput"].forEach(id => {
+        document.getElementById(id).value = "";
+      });
+      notice.textContent = "تم الحفظ على جهازك.";
+      setTimeout(() => { notice.textContent = ""; }, 2500);
+    }
+
+    function addQuestion() {
+      const branch = document.getElementById("qBranchSelect").value;
+      const question = document.getElementById("qTextInput").value.trim();
+      const opts = [0, 1, 2, 3].map(i => document.getElementById("opt" + i).value.trim()).filter(Boolean);
+      const correctIdx = Number(document.getElementById("qCorrectSelect").value);
+      const explanation = document.getElementById("qExplainInput").value.trim();
+      const notice = document.getElementById("questionNotice");
+
+      if (!question || opts.length < 2) {
+        notice.textContent = "يرجى كتابة السؤال وخيارين على الأقل.";
+        return;
+      }
+
+      adminQuestions.unshift({
+        branch,
+        question,
+        options: opts,
+        correct: correctIdx < opts.length ? correctIdx : 0,
+        explanation: explanation || ""
+      });
+
+      saveAdminData();
+      ["qTextInput", "opt0", "opt1", "opt2", "opt3", "qExplainInput"].forEach(id => {
+        document.getElementById(id).value = "";
+      });
+      notice.textContent = "تم حفظ السؤال على جهازك.";
+      setTimeout(() => { notice.textContent = ""; }, 2500);
+    }
+
+    function deleteLesson(id) {
+      adminLessons = adminLessons.filter(x => x.id !== id);
+      saveAdminData();
+    }
+
+    function deleteQuestion(idx) {
+      adminQuestions.splice(idx, 1);
+      saveAdminData();
+    }
+
+    function renderAll() {
+      document.getElementById("lessonsCount").textContent = toArabicDigits(adminLessons.length);
+      document.getElementById("questionsCount").textContent = toArabicDigits(adminQuestions.length);
+
+      const lBox = document.getElementById("lessonsList");
+      lBox.innerHTML = adminLessons.length ? adminLessons.map(item => `
+        <div class="item-row">
+          <div>
+            <span class="badge ${item.isQuran ? "badge-quran" : ""}">${item.branch}</span>
+            <span class="badge">${item.grade}</span>
+            <strong>${item.title}</strong>
+            ${item.youtubeUrl ? `<div class="muted">فيديو: ${item.youtubeUrl}</div>` : ""}
+          </div>
+          <button class="btn btn-danger" onclick="deleteLesson('${item.id}')">حذف</button>
+        </div>
+      `).join("") : `<p class="muted">لم تُضف دروس أو آيات بعد.</p>`;
+
+      const qBox = document.getElementById("questionsList");
+      qBox.innerHTML = adminQuestions.length ? adminQuestions.map((q, idx) => `
+        <div class="item-row">
+          <div>
+            <span class="badge">${q.branch}</span>
+            <span>${q.question}</span>
+          </div>
+          <button class="btn btn-danger" onclick="deleteQuestion(${idx})">حذف</button>
+        </div>
+      `).join("") : `<p class="muted">لم تُضف أسئلة بعد.</p>`;
+
+      updateExportPreview();
+    }
+
+    function getPayload() {
+      return JSON.stringify({
+        platform: "القمة في اللغة العربية",
+        exportedAt: new Date().toISOString(),
+        lessons: adminLessons,
+        questions: adminQuestions
+      }, null, 2);
+    }
+
+    function updateExportPreview() {
+      const el = document.getElementById("jsonPreview");
+      if (el) el.value = getPayload();
+    }
+
+    function downloadJson() {
+      const blob = new Blob([getPayload()], { type: "application/json;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "qimma-update.json";
+      a.click();
+      URL.revokeObjectURL(url);
+      document.getElementById("exportNotice").textContent = "تم تنزيل ملف التحديث qimma-update.json";
+    }
+
+    function copyPayload() {
+      const ta = document.getElementById("jsonPreview");
+      ta.select();
+      document.execCommand("copy");
+      document.getElementById("exportNotice").textContent = "تم نسخ البيانات إلى الحافظة.";
+    }
+
+    function resetAdminData() {
+      localStorage.removeItem("qimma_admin_lessons_v1");
+      localStorage.removeItem("qimma_admin_questions_v1");
+      adminLessons = [];
+      adminQuestions = [];
+      renderAll();
+      document.getElementById("exportNotice").textContent = "تم إفراغ البيانات المحلية.";
+    }
+
+    function installHint() {
+      alert("لتثبيت هذه النسخة على هاتفك: افتحها في متصفح Chrome واضغط على القائمة (⋮) ثم اختر «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق».");
+    }
+
+    loadAdminData();
+    renderAll();
+  </script>
+</body>
+  </html>
