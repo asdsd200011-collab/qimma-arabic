@@ -68,7 +68,7 @@
     .hero {
       background: linear-gradient(150deg, var(--emerald-dark) 0%, var(--emerald) 58%, var(--emerald-mid) 100%);
       color: #ffffff;
-      padding: 24px 16px 46px;
+      padding: 24px 16px 48px;
       border-bottom: 4px solid var(--gold);
     }
 
@@ -117,6 +117,50 @@
       color: #e4f0eb;
       max-width: 820px;
       font-size: 15px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .luxury-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .luxury-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .luxury-btn.whatsapp {
+      background: linear-gradient(135deg, #d8a336 0%, #c4922a 100%);
+      color: #09261f;
+      border: 1px solid #f4d68e;
+      box-shadow: 0 8px 20px rgba(196, 146, 42, 0.32);
+    }
+
+    .luxury-btn.install {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(229, 198, 131, 0.75);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    }
+
+    .luxury-btn.install:hover {
+      background: rgba(255, 255, 255, 0.22);
     }
 
     .index-panel {
@@ -515,6 +559,67 @@
       font-size: 14px;
     }
 
+    .social-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-top: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .social-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .social-header h2 {
+      margin: 0;
+      font-size: 19px;
+      color: var(--emerald-dark);
+    }
+
+    .social-group-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      margin: 14px 0 8px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--emerald-dark);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      transition: 0.2s ease;
+    }
+
+    .social-btn:hover {
+      border-color: var(--gold);
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
     .empty-state {
       background: var(--surface);
       border: 1px dashed var(--border);
@@ -554,6 +659,27 @@
         <p>
           محتوى تعليمي عام ومنظم لجميع الطلاب من الرابع الابتدائي إلى الثالث الثانوي: فهرس شامل، شروحات مبسطة، إعراب آيات قرآنية مختارة، واختبارات تفاعلية فورية.
         </p>
+
+        <div class="hero-actions">
+          <a
+            class="luxury-btn whatsapp"
+            href="https://wa.me/201119697107"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>💬</span>
+            <span>تواصل مع إدارة المنصة (01119697107)</span>
+          </a>
+
+          <button
+            class="luxury-btn install"
+            id="installAppBtn"
+            type="button"
+          >
+            <span>📲</span>
+            <span>تثبيت المنصة كتطبيق على الهاتف</span>
+          </button>
+        </div>
       </div>
     </header>
   </div>
@@ -661,6 +787,65 @@
         <span class="count-pill" id="quizCount">0 سؤال</span>
       </div>
       <div id="quizContainer"></div>
+    </section>
+
+    <section class="social-panel" aria-label="مجموعات وقنوات المنصة">
+      <div class="social-header">
+        <h2>مجموعات وقنوات منصة القمة</h2>
+        <span class="index-sub">اختر المجموعة أو القناة المناسبة لمرحلتك الدراسية</span>
+      </div>
+
+      <div class="social-group-title">مجموعات فيسبوك حسب المراحل:</div>
+      <div class="social-links">
+        <a class="social-btn" href="https://www.facebook.com/share/p2F1r6XoEY75Ecuk/?mibextid=A7sQZp" target="_blank" rel="noopener noreferrer">
+          <span>📘</span>
+          <span>المجموعة الأساسية والصفوف الأولى</span>
+        </a>
+        <a class="social-btn" href="https://www.facebook.com/share/4K6Q5ofRoVM6JByN/?mibextid=A7sQZp" target="_blank" rel="noopener noreferrer">
+          <span>📘</span>
+          <span>مجموعة الصف الرابع</span>
+        </a>
+        <a class="social-btn" href="https://www.facebook.com/share/9wJJsVrhPL7EnXKD/?mibextid=A7sQZp" target="_blank" rel="noopener noreferrer">
+          <span>📘</span>
+          <span>مجموعة الصف الخامس</span>
+        </a>
+        <a class="social-btn" href="https://www.facebook.com/share/mb9mZvWjpVwghxzg/?mibextid=A7sQZp" target="_blank" rel="noopener noreferrer">
+          <span>📘</span>
+          <span>مجموعة الصف السادس</span>
+        </a>
+        <a class="social-btn" href="https://www.facebook.com/share/qNXgdVLGxgaKa2NT/?mibextid=A7sQZp" target="_blank" rel="noopener noreferrer">
+          <span>📘</span>
+          <span>مجموعة المرحلة الإعدادية</span>
+        </a>
+        <a class="social-btn" href="https://www.facebook.com/share/a36Pi7orj3KdJfC6/?mibextid=A7sQZp" target="_blank" rel="noopener noreferrer">
+          <span>📘</span>
+          <span>مجموعة المرحلة الثانوية</span>
+        </a>
+      </div>
+
+      <div class="social-group-title">قنوات التليجرام (كتب وملازم) وقناة الواتساب وتيك توك:</div>
+      <div class="social-links">
+        <a class="social-btn" href="https://whatsapp.com/channel/0029VaDHF2I545v4EJUdNQ3y" target="_blank" rel="noopener noreferrer">
+          <span>📢</span>
+          <span>قناة الواتساب</span>
+        </a>
+        <a class="social-btn" href="https://t.me/mosarb" target="_blank" rel="noopener noreferrer">
+          <span>📚</span>
+          <span>تليجرام المرحلة الابتدائية</span>
+        </a>
+        <a class="social-btn" href="https://t.me/AlAzharyajmana2" target="_blank" rel="noopener noreferrer">
+          <span>📚</span>
+          <span>تليجرام المرحلة الإعدادية</span>
+        </a>
+        <a class="social-btn" href="https://t.me/AlAzhar3yajmana" target="_blank" rel="noopener noreferrer">
+          <span>📚</span>
+          <span>تليجرام المرحلة الثانوية</span>
+        </a>
+        <a class="social-btn" href="https://www.tiktok.com/@mostafa_ahmed33440?_r=1&_t=ZS-9C9XLwlqUvU" target="_blank" rel="noopener noreferrer">
+          <span>🎵</span>
+          <span>تيك توك المنصة</span>
+        </a>
+      </div>
     </section>
   </main>
 
@@ -876,6 +1061,36 @@
     const modalTitle = document.getElementById("modalTitle");
     const modalBody = document.getElementById("modalBody");
     const closeModalBtn = document.getElementById("closeModalBtn");
+    const installAppBtn = document.getElementById("installAppBtn");
+
+    let deferredInstallPrompt = null;
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
+
+    installAppBtn.addEventListener("click", async () => {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        return;
+      }
+
+      openModal(
+        "تثبيت المنصة كتطبيق على الهاتف",
+        `
+        <p style="font-size:15px; color:var(--text);">
+          يمكنك إضافة <strong>منصة القمة التعليمية</strong> إلى الشاشة الرئيسية على هاتفك لتعمل كأيقونة تطبيق سريعة:
+        </p>
+        <ul style="padding-right:20px; color:var(--text); font-size:14px;">
+          <li><strong>في أندرويد (Chrome / Samsung Internet):</strong> افتح قائمة المتصفح (⋮ أو ☰) واختر <strong>إضافة إلى الشاشة الرئيسية</strong> أو <strong>تثبيت التطبيق</strong>.</li>
+          <li><strong>في آيفون (Safari):</strong> اضغط على زر المشاركة (مربع بداخله سهم للأعلى) واختر <strong>إضافة إلى الشاشة الرئيسية</strong>.</li>
+        </ul>
+      `
+      );
+    });
 
     function matchesFilters(item, isQuran = false) {
       const q = state.search.trim().toLowerCase();
