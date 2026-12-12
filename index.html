@@ -68,4 +68,1101 @@
     .hero {
       background: linear-gradient(150deg, var(--emerald-dark) 0%, var(--emerald) 58%, var(--emerald-mid) 100%);
       color: #ffffff;
-      padding: 24px 16px 
+      padding: 24px 16px 46px;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 4px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+
+    .badge.gold {
+      background: rgba(196, 146, 42, 0.22);
+      border-color: var(--gold-border);
+      color: #fff3d6;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      margin: 4px 0 8px;
+      font-size: clamp(23px, 3.5vw, 34px);
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+
+    .hero p {
+      margin: 0;
+      color: #e4f0eb;
+      max-width: 820px;
+      font-size: 15px;
+    }
+
+    .index-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-top: -26px;
+      box-shadow: var(--shadow);
+    }
+
+    .index-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .index-header h2 {
+      margin: 0;
+      font-size: 20px;
+      color: var(--emerald-dark);
+    }
+
+    .index-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .index-sections-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .index-jump-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 14px;
+      text-align: right;
+      cursor: pointer;
+      transition: 0.2s ease;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .index-jump-card:hover {
+      border-color: var(--gold);
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .index-jump-card strong {
+      color: var(--emerald-dark);
+      font-size: 15px;
+    }
+
+    .index-jump-card span {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    .grades-index-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      margin-bottom: 10px;
+    }
+
+    .grades-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .grade-pill-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.18s ease;
+      font-family: inherit;
+    }
+
+    .grade-pill-btn:hover,
+    .grade-pill-btn.active {
+      background: var(--emerald);
+      color: #ffffff;
+      border-color: var(--emerald);
+    }
+
+    .controls-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-top: 16px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      align-items: end;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      margin-bottom: 6px;
+    }
+
+    .field select,
+    .field input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 22px 0 18px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s ease;
+      font-family: inherit;
+    }
+
+    .tab-btn.active {
+      background: var(--emerald);
+      color: #ffffff;
+      border-color: var(--emerald);
+    }
+
+    .section-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .section-title-row h2 {
+      margin: 0;
+      font-size: 20px;
+      color: var(--emerald-dark);
+    }
+
+    .count-pill {
+      background: var(--gold-light);
+      color: #7c5409;
+      border: 1px solid var(--gold-border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .chip {
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--emerald-dark);
+      font-weight: 700;
+    }
+
+    .chip.quran {
+      background: var(--gold-light);
+      color: #7c5409;
+      border: 1px solid var(--gold-border);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: var(--emerald-dark);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .verse-box {
+      background: #fbfaf6;
+      border-right: 4px solid var(--gold);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 10px 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--emerald);
+      background: var(--emerald);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      font-family: inherit;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: var(--emerald);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 26, 22, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--surface);
+      border-radius: var(--radius);
+      max-width: 720px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      color: var(--emerald-dark);
+    }
+
+    .close-btn {
+      background: var(--surface-alt);
+      border: none;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 15px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .parsing-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .parsing-table th,
+    .parsing-table td {
+      border: 1px solid var(--border);
+      padding: 9px 11px;
+      text-align: right;
+    }
+
+    .parsing-table th {
+      background: var(--surface-alt);
+      color: var(--emerald-dark);
+    }
+
+    .quiz-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .option-btn {
+      display: block;
+      width: 100%;
+      text-align: right;
+      padding: 11px 14px;
+      margin-bottom: 8px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 14px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .option-btn.correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .option-btn.wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .feedback {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      font-size: 14px;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px 14px 36px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-banner-wrap">
+    <div class="banner-container">
+      <div class="series-banner-card">
+        <img
+          src="azhar-banner.jpg"
+          alt="الأزهر يجمعنا دين ودنيا"
+          onerror="this.parentElement.style.display='none';"
+        />
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <span class="badge gold">الأزهر يجمعنا دين ودنيا</span>
+          <span class="badge">منصة القمة التعليمية — نسخة عرض واختبارات للطلاب</span>
+        </div>
+        <h1>بوابة اللغة العربية وإعراب القرآن الكريم</h1>
+        <p>
+          محتوى تعليمي عام ومنظم لجميع الطلاب من الرابع الابتدائي إلى الثالث الثانوي: فهرس شامل، شروحات مبسطة، إعراب آيات قرآنية مختارة، واختبارات تفاعلية فورية.
+        </p>
+      </div>
+    </header>
+  </div>
+
+  <main class="container">
+    <section class="index-panel" aria-label="فهرس المنصة">
+      <div class="index-header">
+        <h2>فهرس المنصة والمراحل الدراسية</h2>
+        <span class="index-sub">اختر قسماً أو مرحلة للانتقال المباشر وتصفية المحتوى</span>
+      </div>
+
+      <div class="index-sections-grid">
+        <button type="button" class="index-jump-card" data-jump-tab="lessons">
+          <strong>١. الدروس والشروحات</strong>
+          <span>النحو والبلاغة والنصوص لكل المراحل</span>
+        </button>
+
+        <button type="button" class="index-jump-card" data-jump-tab="quran">
+          <strong>٢. إعراب القرآن الكريم</strong>
+          <span>آيات مختارة وإعراب تفصيلي للكلمات</span>
+        </button>
+
+        <button type="button" class="index-jump-card" data-jump-tab="quiz">
+          <strong>٣. الاختبارات التفاعلية</strong>
+          <span>تدريبات فورية مع تصحيح وتوضيح القاعدة</span>
+        </button>
+      </div>
+
+      <div class="grades-index-title">فهرس المراحل الدراسية:</div>
+      <div class="grades-pills" id="gradesIndexPills">
+        <button type="button" class="grade-pill-btn active" data-grade="all">جميع المراحل</button>
+        <button type="button" class="grade-pill-btn" data-grade="الرابع الابتدائي">الرابع الابتدائي</button>
+        <button type="button" class="grade-pill-btn" data-grade="الخامس الابتدائي">الخامس الابتدائي</button>
+        <button type="button" class="grade-pill-btn" data-grade="السادس الابتدائي">السادس الابتدائي</button>
+        <button type="button" class="grade-pill-btn" data-grade="الأول الإعدادي">الأول الإعدادي</button>
+        <button type="button" class="grade-pill-btn" data-grade="الثاني الإعدادي">الثاني الإعدادي</button>
+        <button type="button" class="grade-pill-btn" data-grade="الثالث الإعدادي">الثالث الإعدادي</button>
+        <button type="button" class="grade-pill-btn" data-grade="الأول الثانوي">الأول الثانوي</button>
+        <button type="button" class="grade-pill-btn" data-grade="الثاني الثانوي">الثاني الثانوي</button>
+        <button type="button" class="grade-pill-btn" data-grade="الثالث الثانوي">الثالث الثانوي</button>
+        <button type="button" class="grade-pill-btn" data-grade="عام / القرآن الكريم">عام / القرآن الكريم</button>
+      </div>
+    </section>
+
+    <section class="controls-panel" aria-label="أدوات التصفية والبحث">
+      <div class="field">
+        <label for="gradeFilter">المرحلة الدراسية</label>
+        <select id="gradeFilter">
+          <option value="all">جميع المراحل (ابتدائي - إعدادي - ثانوي)</option>
+          <option value="الرابع الابتدائي">الرابع الابتدائي</option>
+          <option value="الخامس الابتدائي">الخامس الابتدائي</option>
+          <option value="السادس الابتدائي">السادس الابتدائي</option>
+          <option value="الأول الإعدادي">الأول الإعدادي</option>
+          <option value="الثاني الإعدادي">الثاني الإعدادي</option>
+          <option value="الثالث الإعدادي">الثالث الإعدادي</option>
+          <option value="الأول الثانوي">الأول الثانوي</option>
+          <option value="الثاني الثانوي">الثاني الثانوي</option>
+          <option value="الثالث الثانوي">الثالث الثانوي</option>
+          <option value="عام / القرآن الكريم">عام / القرآن الكريم</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="branchFilter">الفرع الدراسي</label>
+        <select id="branchFilter">
+          <option value="all">كل الفروع</option>
+          <option value="النحو">النحو</option>
+          <option value="البلاغة والأدب">البلاغة والأدب</option>
+          <option value="النصوص والقراءة">النصوص والقراءة</option>
+          <option value="إعراب القرآن الكريم">إعراب القرآن الكريم</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="searchInput">بحث سريع عن درس أو آية أو قاعدة</label>
+        <input id="searchInput" type="search" placeholder="مثال: المبتدأ، النداء، الحمد لله..." />
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="أقسام المنصة" id="contentStart">
+      <button class="tab-btn active" data-tab="lessons" role="tab">الدروس والشروحات</button>
+      <button class="tab-btn" data-tab="quran" role="tab">إعراب القرآن الكريم</button>
+      <button class="tab-btn" data-tab="quiz" role="tab">الاختبارات التفاعلية</button>
+    </nav>
+
+    <section id="lessonsSection">
+      <div class="section-title-row">
+        <h2>الدروس والشروحات</h2>
+        <span class="count-pill" id="lessonsCount">0 درس</span>
+      </div>
+      <div class="grid" id="lessonsGrid"></div>
+    </section>
+
+    <section id="quranSection" style="display: none;">
+      <div class="section-title-row">
+        <h2>إعراب القرآن الكريم</h2>
+        <span class="count-pill" id="quranCount">0 آية</span>
+      </div>
+      <div class="grid" id="quranGrid"></div>
+    </section>
+
+    <section id="quizSection" style="display: none;">
+      <div class="section-title-row">
+        <h2>الاختبارات التفاعلية</h2>
+        <span class="count-pill" id="quizCount">0 سؤال</span>
+      </div>
+      <div id="quizContainer"></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle">التفاصيل</h3>
+        <button class="close-btn" id="closeModalBtn" type="button">إغلاق ✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    الأزهر يجمعنا دين ودنيا — منصة القمة التعليمية
+  </footer>
+
+    <script>
+    const PLATFORM_DATA = {
+      lessons: [
+        {
+          id: "l1",
+          grade: "الرابع الابتدائي",
+          branch: "النحو",
+          title: "أقسام الكلمة: اسم وفعل وحرف",
+          summary: "تعرّف على علامات الاسم (الأل، التنوين، حروف الجر)، وأنواع الفعل (ماضٍ، مضارع، أمر)، والحروف.",
+          explanation: "تنقسم الكلمة في اللغة العربية إلى ثلاثة أقسام: اسم (يدل على إنسان أو حيوان أو نبات أو جماد أو معنى، ويقبل الأل والتنوين)، وفعل (يدل على حدث مقترن بزمن)، وحرف (لا يظهر معناه كاملاً إلا مع غيره مثل: من، إلى، في، على، الباء، الكاف، اللام).",
+          youtubeUrl: ""
+        },
+        {
+          id: "l2",
+          grade: "الخامس الابتدائي",
+          branch: "النحو",
+          title: "المبتدأ والخبر وعلامات الإعراب الأصلية والفرعية",
+          summary: "الجملة الاسمية تتكون من ركنين أساسيين هما المبتدأ والخبر، وكلاهما مرفوع.",
+          explanation: "الجملة الاسمية تبدأ باسم، وركناها الأساسيان المبتدأ والخبر. يُرفع المبتدأ والخبر بالضمة إذا كان مفرداً أو جمع تكسير أو جمع مؤنث سالماً، وبالألف إذا كان مثنى، وبالواو إذا كان جمع مذكر سالماً.",
+          youtubeUrl: ""
+        },
+        {
+          id: "l3",
+          grade: "السادس الابتدائي",
+          branch: "النحو",
+          title: "النكرة والمعرفة وأنواع المعارف",
+          summary: "الفرق بين الاسم النكرة والاسم المعرفة، وأشهر أنواع المعارف في العربية.",
+          explanation: "النكرة اسم يدل على شيء غير معين مثل (كتاب، معلم). والمعرفة اسم يدل على شيء معين مثل: الضمائر، وأعلام الأشخاص والأماكن، وأسماء الإشارة، والأسماء الموصولة، والمعرّف بأل، والمضاف إلى معرفة.",
+          youtubeUrl: ""
+        },
+        {
+          id: "l4",
+          grade: "الأول الإعدادي",
+          branch: "النحو",
+          title: "أنواع الخبر: مفرد وجملة وشبه جملة",
+          summary: "كيف تحدد نوع الخبر بدقة وتضبطه في الجملة الاسمية؟",
+          explanation: "يأتي الخبر مفرداً (ليس جملة ولا شبه جملة، مثل: الطالبُ مجتهدٌ)، أو جملة (اسمية ولها رابط، أو فعلية)، أو شبه جملة (ظرف مكان أو زمان، أو جار ومجرور، مثل: العصفورُ فوقَ الغصنِ).",
+          youtubeUrl: ""
+        },
+        {
+          id: "l5",
+          grade: "الثاني الإعدادي",
+          branch: "النحو",
+          title: "الإعراب والبناء في الأسماء والأفعال",
+          summary: "متى يكون الاسم أو الفعل معرباً يتغير آخره، ومتى يكون مبنياً يلزم حالة واحدة؟",
+          explanation: "الأصل في الأسماء الإعراب ما عدا ستة أنواع مبنية (الضمائر، أسماء الإشارة إلا هذان/هاتان، الأسماء الموصولة إلا اللذان/اللتان، أسماء الشرط والاستفهام، وبعض الظروف). وفي الأفعال: الماضي والأمر مبنيان دائماً، والمضارع معرب إلا في حالتي اتصاله بنون النسوة أو نون التوكيد.",
+          youtubeUrl: ""
+        },
+        {
+          id: "l6",
+          grade: "الثالث الإعدادي",
+          branch: "النحو",
+          title: "أسلوب النداء وأسلوب المدح والذم",
+          summary: "أركان النداء وحكم المنادى، وصور الفاعل مع نِعمَ وبِئسَ وحبذا ولا حبذا.",
+          explanation: "يتكون أسلوب النداء من أداة النداء والمنادى. يُنصب المنادى إذا كان مضافاً أو شبيهاً بالمضاف أو نكرة غير مقصودة، ويُبنى على ما يُرفع به في محل نصب إذا كان علماً مفرداً أو نكرة مقصودة.",
+          youtubeUrl: ""
+        },
+        {
+          id: "l7",
+          grade: "الأول الثانوي",
+          branch: "البلاغة والأدب",
+          title: "الحقيقة والمجاز والتشبيه البليغ والاستعارة",
+          summary: "مدخل عملي لفهم الصور البيانية والتمييز بين التعبير الحقيقي والتعبير المجازي.",
+          explanation: "التعبير الحقيقي يستخدم الألفاظ في معناها الأصلي، بينما التعبير المجازي ينقل اللفظ لعلاقة المشابهة أو غيرها. التشبيه البليغ يجمع المشبه والمشبه به فقط دون أداة ولا وجه شبه، والاستعارة تشبيه حُذف أحد طرفيه.",
+          youtubeUrl: ""
+        },
+        {
+          id: "l8",
+          grade: "الثاني الثانوي",
+          branch: "النحو",
+          title: "أسلوب الشرط وجزم الفعل المضارع",
+          summary: "أدوات الشرط الجازمة لفعلين، واقتران جواب الشرط بالفاء.",
+          explanation: "تجزم أدوات الشرط الجازمة فعل الشرط وجوابه (مثل: إن، مَن، ما، مهما، متى، أين، حيثما، أي). ويجب اقتران جواب الشرط بالفاء إذا كان جملة اسمية أو طلبية أو مسبوقاً بجامد أو (ما، لن، قد، السين، سوف).",
+          youtubeUrl: ""
+        },
+        {
+          id: "l9",
+          grade: "الثالث الثانوي",
+          branch: "النحو",
+          title: "المصادر: الثلاثي والرباعي والخماسي والسداسي والميمي",
+          summary: "ضبط أوزان المصادر وصياغتها بدقة.",
+          explanation: "مصادر الأفعال الرباعية قياسية على أوزان محددة مثل: (أفعل ← إفعال)، (فعّل ← تفعيل أو تفعلة)، (فاعل ← مفاعلة أو فعال)، (فعلل ← فعللة أو فعلال). أما الثلاثي فغالب مصادره سماعية وتُعرف بالرجوع إلى الفعل ودلالته.",
+          youtubeUrl: ""
+        }
+      ],
+      quranParsing: [
+        {
+          id: "q1",
+          surah: "سورة الفاتحة (٢)",
+          grade: "عام / القرآن الكريم",
+          verse: "﴿ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴾",
+          note: "آية تأسيسية في إعراب الجملة الاسمية والإضافة والجر.",
+          words: [
+            { word: "الْحَمْدُ", parsing: "مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة على آخره." },
+            { word: "لِلَّهِ", parsing: "اللام حرف جر مبني على الكسر، ولفظ الجلالة اسم مجرور وعلامة جره الكسرة، وشبه الجملة في محل رفع خبر المبتدأ." },
+            { word: "رَبِّ", parsing: "نعت مجرور وعلامة جره الكسرة الظاهرة (أو بدل مجرور)، وهو مضاف." },
+            { word: "الْعَالَمِينَ", parsing: "مضاف إليه مجرور وعلامة جره الياء لأنه ملحق بجمع المذكر السالم." }
+          ]
+        },
+        {
+          id: "q2",
+          surah: "سورة الفاتحة (٥)",
+          grade: "عام / القرآن الكريم",
+          verse: "﴿ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴾",
+          note: "تقديم المفعول به الضمير المنفصل لإفادة الاختصاص والحصر.",
+          words: [
+            { word: "إِيَّاكَ", parsing: "ضمير نصب منفصل مبني على الفتح في محل نصب مفعول به مقدم، والكاف حرف خطاب مبني على الفتح لا محل له من الإعراب." },
+            { word: "نَعْبُدُ", parsing: "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، والفاعل ضمير مستتر وجوباً تقديره (نحن)." },
+            { word: "وَإِيَّاكَ", parsing: "الواو حرف عطف مبني على الفتح، و(إياك) ضمير نصب منفصل مبني على الفتح في محل نصب مفعول به مقدم." },
+            { word: "نَسْتَعِينُ", parsing: "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، والفاعل ضمير مستتر وجوباً تقديره (نحن)." }
+          ]
+        },
+        {
+          id: "q3",
+          surah: "سورة الإخلاص (١ - ٢)",
+          grade: "عام / القرآن الكريم",
+          verse: "﴿ قُلْ هُوَ اللَّهُ أَحَدٌ * اللَّهُ الصَّمَدُ ﴾",
+          note: "تتابع الأفعال والضمائر والمبتدأ والخبر بوضوح.",
+          words: [
+            { word: "قُلْ", parsing: "فعل أمر مبني على السكون، والفاعل ضمير مستتر وجوباً تقديره (أنت)." },
+            { word: "هُوَ", parsing: "ضمير رفع منفصل مبني على الفتح في محل رفع مبتدأ." },
+            { word: "اللَّهُ", parsing: "لفظ الجلالة خبر المبتدأ مرفوع وعلامة رفعه الضمة (أو مبتدأ ثانٍ مرفوع)." },
+            { word: "أَحَدٌ", parsing: "خبر مرفوع وعلامة رفعه الضمة الظاهرة." },
+            { word: "اللَّهُ الصَّمَدُ", parsing: "(اللَّهُ) مبتدأ مرفوع بالضمة، و(الصَّمَدُ) خبر مرفوع وعلامة رفعه الضمة الظاهرة." }
+          ]
+        }
+      ],
+      quizzes: [
+        {
+          id: "z1",
+          grade: "الخامس الابتدائي",
+          branch: "النحو",
+          question: "في جملة: «المعلمونَ مخلصونَ»، علامة رفع المبتدأ والخبر هي:",
+          options: ["الضمة الظاهرة", "الألف", "الواو", "ثبوت النون"],
+          correctIndex: 2,
+          explanation: "لأن كلاً من (المعلمون) و(مخلصون) جمع مذكر سالم، وجمع المذكر السالم يُرفع بالواو."
+        },
+        {
+          id: "z2",
+          grade: "الأول الإعدادي",
+          branch: "النحو",
+          question: "ما نوع الخبر في جملة: «الكتابُ فوائدُهُ كثيرةٌ»؟",
+          options: ["خبر مفرد", "خبر جملة اسمية", "خبر جملة فعلية", "خبر شبه جملة"],
+          correctIndex: 1,
+          explanation: "الخبر جملة اسمية (فوائدُهُ كثيرةٌ) اشتملت على رابط يعود على المبتدأ وهو الهاء في (فوائده)."
+        },
+        {
+          id: "z3",
+          grade: "عام / القرآن الكريم",
+          branch: "إعراب القرآن الكريم",
+          question: "في قوله تعالى: ﴿ رَبِّ الْعَالَمِينَ ﴾، تُعرب كلمة (العالمين):",
+          options: ["مفعولاً به منصوباً بالياء", "مضافاً إليه مجروراً بالياء", "نعتاً مرفوعاً بالواو", "حالاً منصوبة بالياء"],
+          correctIndex: 1,
+          explanation: "كلمة (العالمين) مضاف إليه مجرور وعلامة جره الياء لأنه ملحق بجمع المذكر السالم."
+        },
+        {
+          id: "z4",
+          grade: "الثاني الثانوي",
+          branch: "النحو",
+          question: "في أسلوب الشرط: «مَن يتقِ اللهَ يعلُ قدرُهُ»، فعلان مضارعان مجزومان وعلامة جزمهما:",
+          options: ["السكون", "حذف النون", "حذف حرف العلة", "الفتحة"],
+          correctIndex: 2,
+          explanation: "الفعلان (يتقِ) و(يعلُ) معتلا الآخر، وعلامة جزمهما حذف حرف العلة (الياء والواو)."
+        }
+      ]
+    };
+
+    const state = {
+      grade: "all",
+      branch: "all",
+      search: "",
+      tab: "lessons",
+      selectedAnswers: {}
+    };
+
+    const gradeFilter = document.getElementById("gradeFilter");
+    const branchFilter = document.getElementById("branchFilter");
+    const searchInput = document.getElementById("searchInput");
+    const tabButtons = document.querySelectorAll(".tab-btn");
+    const gradePills = document.querySelectorAll(".grade-pill-btn");
+    const jumpCards = document.querySelectorAll("[data-jump-tab]");
+
+    const lessonsSection = document.getElementById("lessonsSection");
+    const quranSection = document.getElementById("quranSection");
+    const quizSection = document.getElementById("quizSection");
+
+    const lessonsGrid = document.getElementById("lessonsGrid");
+    const quranGrid = document.getElementById("quranGrid");
+    const quizContainer = document.getElementById("quizContainer");
+
+    const lessonsCount = document.getElementById("lessonsCount");
+    const quranCount = document.getElementById("quranCount");
+    const quizCount = document.getElementById("quizCount");
+
+    const modal = document.getElementById("detailModal");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalBody = document.getElementById("modalBody");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+
+    function matchesFilters(item, isQuran = false) {
+      const q = state.search.trim().toLowerCase();
+      const gradeMatch =
+        state.grade === "all" ||
+        item.grade === state.grade ||
+        (isQuran && state.grade === "عام / القرآن الكريم");
+      const branchMatch =
+        state.branch === "all" ||
+        (item.branch && item.branch === state.branch) ||
+        (isQuran && state.branch === "إعراب القرآن الكريم");
+
+      const hay = JSON.stringify(item).toLowerCase();
+      const searchMatch = !q || hay.includes(q);
+      return gradeMatch && branchMatch && searchMatch;
+    }
+
+    function syncGradeUI(gradeValue) {
+      state.grade = gradeValue;
+      gradeFilter.value = gradeValue;
+      gradePills.forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.grade === gradeValue);
+      });
+    }
+
+    function openModal(title, htmlContent) {
+      modalTitle.textContent = title;
+      modalBody.innerHTML = htmlContent;
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function closeModal() {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      modalBody.innerHTML = "";
+    }
+
+    closeModalBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    function renderLessons() {
+      const filtered = PLATFORM_DATA.lessons.filter((l) => matchesFilters(l, false));
+      lessonsCount.textContent = `${filtered.length} درس`;
+
+      if (!filtered.length) {
+        lessonsGrid.innerHTML = `<div class="empty-state">لا توجد دروس مطابقة للتصفية الحالية. اختر «جميع المراحل» أو عدّل كلمة البحث.</div>`;
+        return;
+      }
+
+      lessonsGrid.innerHTML = filtered
+        .map(
+          (lesson, idx) => `
+          <article class="card">
+            <div>
+              <div class="card-meta">
+                <span class="chip">${lesson.grade}</span>
+                <span class="chip">${lesson.branch}</span>
+              </div>
+              <h3>${lesson.title}</h3>
+              <p>${lesson.summary}</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn" type="button" data-open-lesson="${idx}">قراءة الشرح الكامل</button>
+              ${
+                lesson.youtubeUrl
+                  ? `<a class="btn secondary" href="${lesson.youtubeUrl}" target="_blank" rel="noopener noreferrer">مشاهدة الفيديو</a>`
+                  : ""
+              }
+            </div>
+          </article>
+        `
+        )
+        .join("");
+
+      lessonsGrid.querySelectorAll("[data-open-lesson]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = filtered[Number(btn.dataset.openLesson)];
+          openModal(
+            item.title,
+            `
+            <div class="card-meta">
+              <span class="chip">${item.grade}</span>
+              <span class="chip">${item.branch}</span>
+            </div>
+            <p style="font-size:15px; color:var(--text);">${item.explanation}</p>
+          `
+          );
+        });
+      });
+    }
+
+    function renderQuran() {
+      const filtered = PLATFORM_DATA.quranParsing.filter((q) => matchesFilters(q, true));
+      quranCount.textContent = `${filtered.length} آية`;
+
+      if (!filtered.length) {
+        quranGrid.innerHTML = `<div class="empty-state">لا توجد آيات مطابقة للبحث أو المرحلة المحددة.</div>`;
+        return;
+      }
+
+      quranGrid.innerHTML = filtered
+        .map(
+          (item, idx) => `
+          <article class="card">
+            <div>
+              <div class="card-meta">
+                <span class="chip quran">${item.surah}</span>
+                <span class="chip">${item.grade}</span>
+              </div>
+              <div class="verse-box">${item.verse}</div>
+              <p>${item.note}</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn" type="button" data-open-quran="${idx}">عرض إعراب الكلمات</button>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+
+      quranGrid.querySelectorAll("[data-open-quran]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = filtered[Number(btn.dataset.open-quran)];
+          const rows = item.words
+            .map(
+              (w) => `
+              <tr>
+                <td><strong>${w.word}</strong></td>
+                <td>${w.parsing}</td>
+              </tr>
+            `
+            )
+            .join("");
+
+          openModal(
+            `${item.surah} — الإعراب التفصيلي`,
+            `
+            <div class="verse-box">${item.verse}</div>
+            <table class="parsing-table">
+              <thead>
+                <tr>
+                  <th>الكلمة / الموضع</th>
+                  <th>الإعراب</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          `
+          );
+        });
+      });
+    }
+
+    function renderQuiz() {
+      const filtered = PLATFORM_DATA.quizzes.filter((z) => matchesFilters(z, false));
+      quizCount.textContent = `${filtered.length} سؤال`;
+
+      if (!filtered.length) {
+        quizContainer.innerHTML = `<div class="empty-state">لا توجد أسئلة مطابقة للتصفية الحالية.</div>`;
+        return;
+      }
+
+      let answeredCount = 0;
+      let correctCount = 0;
+
+      const cardsHtml = filtered
+        .map((q, qIdx) => {
+          const chosen = state.selectedAnswers[q.id];
+          const hasAnswered = typeof chosen === "number";
+          if (hasAnswered) {
+            answeredCount++;
+            if (chosen === q.correctIndex) correctCount++;
+          }
+
+          const optionsHtml = q.options
+            .map((opt, oIdx) => {
+              let cls = "option-btn";
+              if (hasAnswered) {
+                if (oIdx === q.correctIndex) cls += " correct";
+                else if (oIdx === chosen) cls += " wrong";
+              }
+              return `<button type="button" class="${cls}" data-qid="${q.id}" data-oidx="${oIdx}">${opt}</button>`;
+            })
+            .join("");
+
+          return `
+            <div class="quiz-box">
+              <div class="card-meta">
+                <span class="chip">${q.grade}</span>
+                <span class="chip">${q.branch}</span>
+                <span class="chip">سؤال ${qIdx + 1}</span>
+              </div>
+              <h3 style="margin:6px 0 12px; color:var(--emerald-dark);">${q.question}</h3>
+              <div>${optionsHtml}</div>
+              ${
+                hasAnswered
+                  ? `<div class="feedback">
+                      <strong>${chosen === q.correctIndex ? "إجابة صحيحة ✓" : "إجابة غير صحيحة — الإجابة الصحيحة: " + q.options[q.correctIndex]}</strong>
+                      <div style="margin-top:4px;">${q.explanation}</div>
+                    </div>`
+                  : ""
+              }
+            </div>
+          `;
+        })
+        .join("");
+
+      const summaryBar = `
+        <div class="feedback" style="margin-bottom:16px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; align-items:center;">
+          <div>
+            <strong>نتيجتك الحالية:</strong> تمت الإجابة عن ${answeredCount} من ${filtered.length} سؤال — الصحيح: ${correctCount}
+          </div>
+          <button type="button" class="btn secondary" id="resetQuizBtn">إعادة الاختبار</button>
+        </div>
+      `;
+
+      quizContainer.innerHTML = summaryBar + cardsHtml;
+
+      quizContainer.querySelectorAll("[data-qid]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const qid = btn.dataset.qid;
+          const oidx = Number(btn.dataset.oidx);
+          state.selectedAnswers[qid] = oidx;
+          renderQuiz();
+        });
+      });
+
+      const resetBtn = document.getElementById("resetQuizBtn");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          state.selectedAnswers = {};
+          renderQuiz();
+        });
+      }
+    }
+
+    function switchTab(tabName) {
+      state.tab = tabName;
+      tabButtons.forEach((b) => b.classList.toggle("active", b.dataset.tab === tabName));
+      lessonsSection.style.display = tabName === "lessons" ? "block" : "none";
+      quranSection.style.display = tabName === "quran" ? "block" : "none";
+      quizSection.style.display = tabName === "quiz" ? "block" : "none";
+    }
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    jumpCards.forEach((card) => {
+      card.addEventListener("click", () => {
+        switchTab(card.dataset.jumpTab);
+        document.getElementById("contentStart").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    gradePills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        syncGradeUI(pill.dataset.grade);
+        renderAll();
+      });
+    });
+
+    gradeFilter.addEventListener("change", (e) => {
+      syncGradeUI(e.target.value);
+      renderAll();
+    });
+
+    branchFilter.addEventListener("change", (e) => {
+      state.branch = e.target.value;
+      renderAll();
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      renderAll();
+    });
+
+    function renderAll() {
+      renderLessons();
+      renderQuran();
+      renderQuiz();
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>
